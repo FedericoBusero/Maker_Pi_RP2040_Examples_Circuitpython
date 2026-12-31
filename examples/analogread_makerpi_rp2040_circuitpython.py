@@ -1,10 +1,10 @@
-# Circuitpython analogread voorbeeld voor Maker Pi 2040
+# Analog read example for Maker Pi RP2040 CircuitPython
 
 import time
 import board
 from analogio import AnalogIn
 
-# Analoge pinnen op Maker Pi RP2040 grove connectors:
+# Analogue pins on Maker Pi RP2040 grove connectors:
 #	ADC0	GP26	Grove 5
 #	ADC1	GP27	Grove 6
 #	ADC2	GP28	Grove 7
